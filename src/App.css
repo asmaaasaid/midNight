@@ -1,0 +1,93 @@
+.nav-color{
+  background-color: #901E3E;
+}
+.text-color{
+  color: #F5F5F5 !important;
+}
+.transparent-layer{
+  opacity: 0;
+  transition: all 0.7s ease-in-out;
+  height: 100%;
+  overflow: hidden;
+}
+.transparent-layer:hover{
+  opacity: 1;
+  background-color: rgba(0, 0, 0, 0.7);
+}
+ .movie-card:hover{
+  transform: scale(1.05) !important;
+}
+.rounded-img , .transparent-layer , .movie-card{
+  border-top-right-radius: 12px !important;
+  border-bottom-right-radius: 12px !important;
+  border-top-left-radius: 0px !important;
+  border-bottom-left-radius: 0px !important;
+}
+.rounded-img{
+  box-shadow: 8px 0px 11px -5px rgba(0,0,0,0.65);
+  height: 100% !important;
+}
+.movie-card{
+  height: 400px !important;
+  transition: all 0.5s 1.5s ease-in-out;
+}
+.text-logo{
+  font-family: "Playwrite AU QLD", cursive !important;
+}
+.active .page-link{
+  background-color: #901E3E !important;
+  border-color: #901E3E !important;
+  outline: 0 !important;
+  color: #F5F5F5 !important;
+}
+.page-link{
+  color: #1b182c !important;
+}
+.image-width{
+  width: 35%;
+}
+.box-data{
+  background-color: transparent !important;
+  border: 2px solid #901E3E !important;
+  color: whitesmoke !important;
+  transition: all 0.7s ease-in-out;
+}
+.box-data:hover{
+  background-color: #901E3E !important;
+}
+.btn-details{
+  background-color: #901E3E !important;
+  color: whitesmoke !important;
+}
+.btn-details:hover{
+  background-color: #8f1739 !important;
+}
+.details-footer{
+  background-color: #dfdfdf;
+}
+.transparent-layer div{
+  width:fit-content;
+  position:relative;
+ left: -20%;
+}
+.transparent-layer:hover div{
+  left: 0;
+  transition: all 0.5s 1s ease-in-out;
+}
+.dropdown-title{
+  color: whitesmoke !important;
+}
+.loader{
+  background-color: rgba(0, 0, 0, 0.7);
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 999999999;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
