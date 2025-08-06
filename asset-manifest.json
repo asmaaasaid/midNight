@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/midNight/static/css/main.2eee4a4b.css",
+    "main.js": "/midNight/static/js/main.c7405691.js",
+    "static/js/453.c737673d.chunk.js": "/midNight/static/js/453.c737673d.chunk.js",
+    "index.html": "/midNight/index.html",
+    "main.2eee4a4b.css.map": "/midNight/static/css/main.2eee4a4b.css.map",
+    "main.c7405691.js.map": "/midNight/static/js/main.c7405691.js.map",
+    "453.c737673d.chunk.js.map": "/midNight/static/js/453.c737673d.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2eee4a4b.css",
+    "static/js/main.c7405691.js"
+  ]
+}
